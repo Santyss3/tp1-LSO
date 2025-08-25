@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rubik Moonrocks', cursive;
+  background-color: #273b56;
+  color: #333;
+
+}
+
+.header {
+  background-color: #273b56;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.header img{
+  
+  width: clamp(40px, 5vw, 60px);
+  height: auto;
+
+}
+
+.nav a {
+  color: white;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.banner {
+  background-color: #b21d20;
+  text-align: center;
+  color: white;
+  padding: 80px 20px;
+}
+
+.opiniones {
+  background-color: #273b56;
+  padding: 40px 20px;
+  text-align: center;
+}
+.comentario{
+  color: white;
+}
+
+.opiniones h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+
+.comentario {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+.footer {
+  background-color: #b21d20;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
